@@ -1,6 +1,6 @@
 ﻿Le richieste per studiare con l’intelligenza artificiale
 
-Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio, sull’esame PMP® 2026 e sulla PMBOK® Guide 8ª edizione. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
 
 Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
 
@@ -16,7 +16,7 @@ Ripassa con l’IA (dal capitolo 17)
 
 Testo da copiare.
 
-Spiegami in modo semplice Scrum e Kanban secondo la Scrum Guide 2020 e la Kanban Guide 2025: Scrum Team, i cinque eventi, i tre artefatti con i loro impegni, affinamento del backlog, user story e criteri INVEST, definizione di pronto e di fatto, stime relative, burndown e velocity, limiti al lavoro in corso, debito tecnico. Fammi un esempio di uno sprint di due settimane dall’inizio alla fine. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+Spiegami in modo semplice Scrum e Kanban secondo la Scrum Guide 2020 e la Kanban Guide 2025: Scrum Team, i cinque eventi, i tre artefatti con i loro impegni, affinamento del backlog, user story e criteri INVEST, definizione di pronto e di fatto, stime relative, burndown e velocity, limiti al lavoro in corso, debito tecnico. Fammi un esempio di uno sprint di due settimane dall’inizio alla fine. Usa come riferimento la PMBOK® Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
 
 Controllo. Responsabilità con la Tabella 17.2; eventi con la Tabella 17.3 (timebox massimi per uno sprint di un mese); artefatti con la Tabella 17.4; INVEST con la Tabella 17.6; «pronto» e «fatto» con la Tabella 17.9; misure del flusso con la Tabella 17.14; confronto con la Tabella 17.16.
 

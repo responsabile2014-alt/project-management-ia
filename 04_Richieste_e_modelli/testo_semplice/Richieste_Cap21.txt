@@ -1,6 +1,6 @@
 ﻿Le richieste per studiare con l’intelligenza artificiale
 
-Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio, sull’esame PMP® 2026 e sulla PMBOK® Guide 8ª edizione. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
 
 Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
 
@@ -16,7 +16,7 @@ Ripassa con l’IA (dal capitolo 21)
 
 Testo da copiare.
 
-Spiegami in modo semplice le riunioni, gli eventi e gli artefatti del progetto: come si sceglie la riunione giusta; piani, registri, documenti di strategia, report e contratti; artefatti visivi come diagramma di flusso cumulativo, curva S, cruscotti e radiatori di informazioni; le misure lead time, tempo di ciclo e throughput. Fammi un esempio di lettura di un diagramma di flusso cumulativo con numeri piccoli. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+Spiegami in modo semplice le riunioni, gli eventi e gli artefatti del progetto: come si sceglie la riunione giusta; piani, registri, documenti di strategia, report e contratti; artefatti visivi come diagramma di flusso cumulativo, curva S, cruscotti e radiatori di informazioni; le misure lead time, tempo di ciclo e throughput. Fammi un esempio di lettura di un diagramma di flusso cumulativo con numeri piccoli. Usa come riferimento la PMBOK® Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
 
 Controllo. Riunioni con la Tabella 21.3; piani con la Tabella 21.6; registri con la Tabella 21.7; artefatti visivi con la Tabella 21.12; misure del flusso con la Tabella 21.14 e la Figura 21.1; cruscotto con lo Strumento 21.2.
 

@@ -1,6 +1,6 @@
 ﻿Le richieste per studiare con l’intelligenza artificiale
 
-Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio, sull’esame PMP® 2026 e sulla PMBOK® Guide 8ª edizione. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
 
 Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
 
@@ -16,7 +16,7 @@ Ripassa con l’IA (dal capitolo 18)
 
 Testo da copiare.
 
-Spiegami in modo semplice gli altri framework Agile e lo scaling: Extreme Programming con valori e pratiche, Feature-Driven Development, Crystal, DSDM, Disciplined Agile; poi Scrum of Scrums, LeSS e SAFe e come si sceglie tra loro; infine come si valuta la cultura e si pianifica il passaggio all’Agile. Fammi un esempio di un’organizzazione con cinque team che devono coordinarsi. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+Spiegami in modo semplice gli altri framework Agile e lo scaling: Extreme Programming con valori e pratiche, Feature-Driven Development, Crystal, DSDM, Disciplined Agile®; poi Scrum of Scrums, LeSS e SAFe e come si sceglie tra loro; infine come si valuta la cultura e si pianifica il passaggio all’Agile. Fammi un esempio di un’organizzazione con cinque team che devono coordinarsi. Usa come riferimento la PMBOK® Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
 
 Controllo. Framework con la Tabella 18.2; valori e pratiche XP con le Tabelle 18.3 e 18.4; principi DSDM con la Tabella 18.7; scaling con la Tabella 18.10 e lo Strumento 18.1; cultura e passaggio all’Agile con le Tabelle 18.13-18.15.
 

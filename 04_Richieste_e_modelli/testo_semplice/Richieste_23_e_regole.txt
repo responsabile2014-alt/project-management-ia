@@ -1,6 +1,6 @@
 ﻿Le richieste per studiare con l’intelligenza artificiale
 
-Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio, sull’esame PMP® 2026 e sulla PMBOK® Guide 8ª edizione. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
 
 ============================================================
 Come usare questo file
@@ -30,7 +30,7 @@ Strumento 23.4 – Le regole da incollare all’inizio di ogni conversazione
 
 Regole per questa conversazione. Sto preparando l’esame PMP nella versione in vigore dal 9 luglio 2026.
 
-1. Usa come riferimento la PMBOK Guide 8ª edizione (novembre 2025) e il PMP Examination Content Outline di luglio 2026. I 12 principi e gli 8 domini della 7ª edizione e i pesi dell’esame precedente citali solo come storia, dicendolo.
+1. Usa come riferimento la PMBOK® Guide 8ª edizione (novembre 2025) e il PMP Examination Content Outline di luglio 2026. I 12 principi e gli 8 domini della 7ª edizione e i pesi dell’esame precedente citali solo come storia, dicendolo.
 
 2. Non citare, ricordare, ricostruire o condividere domande di esami reali. Le domande che mi proponi devono essere nuove, scritte da te.
 

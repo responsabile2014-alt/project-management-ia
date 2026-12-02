@@ -1,6 +1,6 @@
 ﻿Le richieste per studiare con l’intelligenza artificiale
 
-Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio, sull’esame PMP® 2026 e sulla PMBOK® Guide 8ª edizione. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
 
 Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
 
