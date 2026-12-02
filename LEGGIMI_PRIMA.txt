@@ -1,0 +1,34 @@
+﻿MATERIALI DEL LIBRO «PROJECT MANAGEMENT CON L’INTELLIGENZA ARTIFICIALE»
+Tania Cilio
+
+PRIMA DI TUTTO
+1. Fai clic destro sul file ZIP e scegli «Estrai tutto» (su Mac: doppio clic).
+2. Apri la cartella estratta: non lavorare dentro lo ZIP.
+3. Comincia dalla cartella 01_Inizia_da_qui, file Guida_01_Il_primo_taccuino.pdf.
+
+CHE COSA CARICARE NEL TACCUINO
+Nel taccuino del capitolo carica solo la scheda di ripasso del capitolo e, quando
+l’hai cominciata, la tua scheda degli errori, in Word o in PDF.
+Le schede tematiche servono nei taccuini per dominio e per lacuna e nelle
+conversazioni con un assistente; l’ECO 2026, che scarichi da pmi.org, va nel
+taccuino per dominio. Quali file caricare in ogni taccuino lo dice la Guida 02.
+Non caricare pagine, foto o testo del libro.
+
+LE RICHIESTE
+Sono nella cartella 04_Richieste_e_modelli, in Word e in PDF; nella cartella
+testo_semplice le trovi anche in file di testo, uno per capitolo.
+
+LA PAGINA WEB
+Fai doppio clic su index.html: si apre nel browser e funziona anche senza rete.
+In rete: https://responsabile2014-alt.github.io/project-management-ia/
+Pagina dei materiali: https://github.com/responsabile2014-alt/project-management-ia (Code, poi Download ZIP)
+
+USO CONSENTITO
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.
+
+MARCHI
+PMI, PMP, CAPM e PMBOK sono marchi registrati del Project Management Institute, Inc. Il libro e questi materiali non sono pubblicazioni del PMI e non sono affiliati al PMI, né da esso sponsorizzati o approvati. Gli altri nomi di prodotti, servizi e framework citati che sono marchi, fra cui ChatGPT, Claude, Gemini, Gemini Notebook, NotebookLM, Google, Disciplined Agile, SAFe, Scrum@Scale, LeSS, DSDM, Prosci ADKAR, Situational Leadership, Pearson VUE, GitHub, Word, Windows e Mac, appartengono ai rispettivi titolari; il libro e questi materiali non sono affiliati a tali titolari, né da essi sponsorizzati o approvati.
+
+I dati sull’esame sono verificati al 1º dicembre 2026 e le funzioni degli strumenti cambiano: prima di usarli, controlla le fonti ufficiali indicate nel libro.
+
+© 2026 Tania Cilio. Tutti i diritti riservati.

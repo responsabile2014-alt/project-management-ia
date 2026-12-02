@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 1 – L’esame PMP® dal 9 luglio 2026
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap01.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 1)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Sto preparando l’esame PMP nella versione in vigore dal 9 luglio 2026. Spiegami in modo semplice che cos’è l’Examination Content Outline e come si legge: domini, compiti ed enabler, e come si distinguono i contesti predittivo, Agile e ibrido. I dati te li do io, presi dal mio libro: domini Persone 33%, Processi 41%, Ambiente di business 26%, in tutto 26 compiti; 180 domande in 240 minuti. Per l’esempio ti copio io dall’ECO 2026 un compito con due suoi enabler: spiegami come si leggono. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Dati dell’esame con le Tabelle 1.3 e 1.5; compiti con la Tabella 1.6; enabler con il testo dell’ECO 2026; percorsi di accesso con la Tabella 1.1; segnali dei contesti con la Tabella 1.7. Nessun dato sull’esame va accettato se non coincide con il capitolo 1.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 1
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 1, l’esame PMP dal 9 luglio 2026, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni argomento dai una spiegazione semplice e un errore da evitare, e ripeti ogni numero sull’esame esattamente come è scritto nelle fonti. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Ogni numero dell’audio con le Tabelle 1.1, 1.3 e 1.5: percorsi di accesso, esame in cifre, pesi dei domini. Nessun dato sull’esame va accettato se non coincide con il capitolo 1. Rinvio. Capitolo 1; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 1
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 1 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 1 per chi prepara l’esame PMP. Mostra in sequenza gli otto passaggi dalla verifica dei requisiti al mantenimento della certificazione e, per ciascuno, che cosa fai. Poi mostra i tre domini con il loro peso e il numero dei compiti, e i segnali che distinguono un contesto predittivo da uno Agile o ibrido. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. I passaggi con la Figura 1.1; pesi e compiti con le Tabelle 1.5 e 1.6; segnali dei contesti con la Tabella 1.7. Nel video non deve comparire nessun numero che non trovi nel capitolo 1. Rinvio. Paragrafi 1.3, 1.5 e 1.6.
+
+------------------------------------------------------------
+Presentazione del capitolo 1
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 1 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 1. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti i sette paragrafi del capitolo, dall’1.1 all’1.7; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. I dati della diapositiva del paragrafo 1.4 si controllano con la Tabella 1.3. Rinvio. Capitolo 1, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 1
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per i termini, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 1 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 1, ricavate da queste fonti. Flashcard: sul fronte un termine o un dato dell’esame, come dominio, compito, enabler, PDU o durata dell’esame; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi situazioni di un candidato che prepara la domanda, l’esame o il rinnovo della certificazione, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; i dati con le Tabelle 1.1-1.4; i compiti con la Tabella 1.6. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 1; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

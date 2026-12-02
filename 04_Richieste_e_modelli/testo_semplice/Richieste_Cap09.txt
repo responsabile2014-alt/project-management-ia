@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 9 – Finanza, valore guadagnato e misurazione
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap09.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 9)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Spiegami in modo semplice la finanza del progetto: valore attuale netto, rapporto benefici-costi e periodo di recupero; riserva per contingenze e riserva di gestione; poi il valore guadagnato con PV, EV, AC e BAC, le varianze CV e SV, gli indici CPI e SPI, le previsioni EAC, ETC, VAC e il TCPI. Fammi un esempio numerico nuovo, mostrando ogni formula e ogni passaggio. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Misure di selezione con la Tabella 9.2 e l’Esempio svolto 9.1; riserve con la Tabella 9.8; formule dell’EAC con la Tabella 9.13; esempio completo con la Tabella 9.15; formulari con le Tabelle 9.16, 22.5 e 22.6. Rifai tu ogni calcolo prima di accettarlo.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 9
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 9, finanza, valore guadagnato e misurazione, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni concetto dai una definizione semplice e un errore da evitare; quando la scheda distingue il contesto predittivo da quello Agile, riporta la differenza con le sue parole. Se aggiungi un esempio tuo, di’ che è un esempio inventato e non usare numeri che non sono nelle fonti. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Misure di selezione con la Tabella 9.2; dal totale dei pacchetti al budget con la Tabella 9.8; formule dell’EAC con la Tabella 9.13. Annota ogni frase che non ritrovi nel capitolo. Rinvio. Capitolo 9; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 9
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 9 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 9 per chi prepara l’esame PMP. Mostra come si passa dalle stime dei pacchetti di lavoro alla baseline dei costi e al budget del progetto, poi la curva S con PV, EV e AC alla data di stato. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Mostra l’esempio del portale ordini alla fine del mese 3 con i numeri delle fonti, indicatore per indicatore, passaggio per passaggio. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. Dalle stime al budget con la Figura 9.1 e la Tabella 9.8; la curva S con la Figura 9.2; ogni numero dell’esempio con la Tabella 9.15. Nel video non deve comparire nessun numero che non trovi nelle fonti. Rinvio. Paragrafi 9.5, 9.8 e 9.11; formulario del valore guadagnato, Tabella 22.6.
+
+------------------------------------------------------------
+Presentazione del capitolo 9
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 9 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 9. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti i diciannove paragrafi del capitolo, dal 9.1 al 9.19; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. Le formule delle diapositive si controllano con le Tabelle 9.16 e 22.6. Rinvio. Capitolo 9, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 9
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per termini e formule, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 9 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 9, ricavate da queste fonti. Flashcard: sul fronte un termine o una formula, come riserva di gestione, EV, CPI, EAC o TCPI; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi scenari di progetto, predittivi e Agile, in cui leggere CPI e SPI e scegliere la formula dell’EAC adatta, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; le formule con le Tabelle 9.16 e 22.6; la lettura di CPI e SPI con la Tabella 9.12; la scelta dell’EAC con la Tabella 9.13. Rifai tu ogni calcolo. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 9; formulario, paragrafo 22.3; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 13 – Qualità e miglioramento continuo
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap13.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 13)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Spiegami in modo semplice la qualità nel progetto: qualità e grado, costo della qualità, differenza tra assicurazione qualità, controllo qualità e convalida, i sette strumenti di base, analisi di Pareto e delle cause radice, carta di controllo con limiti di controllo e di specifica, PDCA, Kaizen, Six Sigma e Lean. Fammi un esempio di difetti ricorrenti analizzati con Pareto e Ishikawa. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Qualità e grado con la Tabella 13.2; costo della qualità con la Tabella 13.4; assicurazione e controllo con la Tabella 13.7; strumenti con la Tabella 13.8; Pareto e Ishikawa con le Figure 13.1 e 13.2; limiti con la Tabella 13.11; metodi di miglioramento con la Tabella 13.13.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 13
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 13, qualità e miglioramento continuo, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni concetto dai una definizione semplice e un errore da evitare; quando la scheda distingue il contesto predittivo da quello Agile, riporta la differenza con le sue parole. Se aggiungi un esempio tuo, di’ che è un esempio inventato e non usare numeri che non sono nelle fonti. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Qualità e grado con la Tabella 13.2; costo della qualità con la Tabella 13.4; assicurazione, controllo e convalida con la Tabella 13.7. Annota ogni frase che non ritrovi nel capitolo. Rinvio. Capitolo 13; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 13
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 13 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 13 per chi prepara l’esame PMP. Mostra l’analisi di Pareto dei difetti dell’esempio delle fonti, poi il diagramma di Ishikawa e la carta di controllo con i limiti di controllo e i limiti di specifica. Chiudi con il ciclo PDCA. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Mostra il calcolo del costo della qualità con i numeri delle fonti, passaggio per passaggio. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. Pareto con la Tabella 13.10 e la Figura 13.1; Ishikawa con la Figura 13.2; limiti con la Tabella 13.11 e la Figura 13.3; costo della qualità con la Tabella 13.5. Nel video non deve comparire nessun numero che non trovi nelle fonti. Rinvio. Paragrafi 13.5 e 13.8-13.10; formulario della qualità, Tabella 22.8.
+
+------------------------------------------------------------
+Presentazione del capitolo 13
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 13 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 13. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti i sedici paragrafi del capitolo, dal 13.1 al 13.16; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. Le formule delle diapositive si controllano con la Tabella 22.8. Rinvio. Capitolo 13, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 13
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per termini e formule, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 13 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 13, ricavate da queste fonti. Flashcard: sul fronte un termine o una formula, come grado, costo della non conformità, carta di controllo, limite di specifica o Kaizen; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi scenari di progetto, predittivi e Agile, su difetti, audit, carte di controllo e miglioramento, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; i sette strumenti con la Tabella 13.8; i limiti con la Tabella 13.11; i metodi di miglioramento con la Tabella 13.13; le formule con la Tabella 22.8. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 13; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

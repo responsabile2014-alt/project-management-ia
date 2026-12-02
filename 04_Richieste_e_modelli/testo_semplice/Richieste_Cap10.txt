@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 10 – Stakeholder e comunicazione
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap10.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 10)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Spiegami in modo semplice come si lavora con gli stakeholder: identificarli, registrarli, classificarli con griglie e modelli, valutarne il coinvolgimento sui cinque livelli e gestirne le aspettative. Poi la comunicazione: piano, modello emittente-ricevente, metodi interattivo, push e pull, numero dei canali. Fammi un esempio con quattro stakeholder di un progetto inventato. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Griglie con la Tabella 10.5 e la Figura 10.2; livelli di coinvolgimento con la Tabella 10.7; modello di comunicazione con la Figura 10.3; metodi con la Tabella 10.11; canali n × (n − 1) ÷ 2 con il paragrafo 10.11.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 10
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 10, stakeholder e comunicazione, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni concetto dai una definizione semplice e un errore da evitare; quando la scheda distingue il contesto predittivo da quello Agile, riporta la differenza con le sue parole. Se aggiungi un esempio tuo, di’ che è un esempio inventato e non usare numeri che non sono nelle fonti. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Griglie e modelli con la Tabella 10.5; livelli di coinvolgimento con la Tabella 10.7; metodi di comunicazione con la Tabella 10.11. Annota ogni frase che non ritrovi nel capitolo. Rinvio. Capitolo 10; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 10
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 10 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 10 per chi prepara l’esame PMP. Mostra le sei attività del lavoro sugli stakeholder, poi la griglia potere/interesse con la strategia di ciascun riquadro e il modello di comunicazione emittente-ricevente. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Mostra il calcolo dei canali di comunicazione con i numeri delle fonti, passaggio per passaggio. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. Le attività con la Figura 10.1; la griglia con la Figura 10.2; il modello con la Figura 10.3; i canali con il paragrafo 10.11 e l’Esempio svolto 10.3. Nel video non deve comparire nessun numero che non trovi nelle fonti. Rinvio. Paragrafi 10.1, 10.4, 10.9 e 10.11; formulario, Tabella 22.9.
+
+------------------------------------------------------------
+Presentazione del capitolo 10
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 10 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 10. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti i quattordici paragrafi del capitolo, dal 10.1 al 10.14; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. La formula dei canali, se compare nelle diapositive, si controlla con la Tabella 22.9. Rinvio. Capitolo 10, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 10
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per termini e formule, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 10 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 10, ricavate da queste fonti. Flashcard: sul fronte un termine o una formula, come registro degli stakeholder, livello di coinvolgimento, comunicazione pull o numero dei canali; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi scenari di progetto, predittivi e Agile, su stakeholder resistenti, aspettative e scelta del metodo di comunicazione, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; i livelli con la Tabella 10.7; la matrice compilata con la Tabella 10.8; i metodi con la Tabella 10.11; i canali n × (n − 1) ÷ 2 con il paragrafo 10.11 e la Tabella 22.9. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 10; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

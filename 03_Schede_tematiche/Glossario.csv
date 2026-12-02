@@ -1,0 +1,601 @@
+﻿Italiano;Inglese;Capitoli
+abilità (ADKAR);Ability;19
+accettare (risposta a una minaccia o a un’opportunità);accept;12
+acquirente;buyer;14
+acquisire le risorse (processo);Acquire Resources;5
+adjourning (quinta fase di Tuckman);adjourning;11
+adottare una visione d’insieme (primo principio);Adopt a holistic view;5
+adottare una visione economica (SAFe);Take an economic view;18
+affiancamento;shadowing;6, 11
+affinamento del backlog;backlog refinement, refinement;7, 16, 17
+agile coach (ruolo di facilitazione del team);agile coach;16
+agisci (PDCA);Act;13
+agisci, percepisci, rispondi;act-sense-respond;19
+albero delle decisioni;decision tree;12, 20
+allenare (S2);coaching;19
+alta prestazione (Drexler e Sibbet);high performance;19
+alternativa migliore a un accordo negoziato (BATNA);best alternative to a negotiated agreement;14
+Ambiente di business (dominio);Business Environment;1
+ambiguità (VUCA);ambiguity;12
+ambito (dominio);Scope;5, 7
+analisi degli scostamenti;variance analysis;20
+analisi del valore guadagnato;earned value analysis;20
+analisi della giustificazione economica;business justification analysis;20
+analizzare (DMAIC);Analyze;13
+anticipo (tra due attività);lead;8
+appianamento delle risorse;resource smoothing;8
+appianare / accomodare;smooth / accommodate;11
+applicare il pensiero sistemico (SAFe);Apply systems thinking;18
+applicare una cadenza e sincronizzarsi con una pianificazione comune tra ambiti (SAFe);Apply cadence, synchronize with cross-domain planning;18
+apprendista disilluso (D2);disillusioned learner;19
+approccio a cascata;waterfall;3
+aree di focalizzazione;focus areas;5
+arruolare un esercito di volontari (Kotter, aggiornata);Enlist a volunteer army;19
+ascoltare (attività di base di XP);listening;18
+aspettativa sul livello di servizio (SLE);service level expectation;17
+asset dei processi organizzativi (OPA);organizational process assets;4, 6
+assicurazione qualità;quality assurance;13
+attenzione all’intero prodotto (LeSS);Whole Product Focus;18
+attività chiave (business model canvas);key activities;21
+attuare le risposte ai rischi (processo);Implement Risk Responses;5, 12
+attuazione (Drexler e Sibbet);implementation;19
+"audit (controllo periodico; verifica della domanda)";audit;1, 4
+autogestione (intelligenza emotiva);self-management;11
+autogestito;self-managing;16, 17
+avviare il progetto o la fase (processo);Initiate Project or Phase;5
+azioni (OSCAR);Actions;19
+backlog grooming (nome superato dell’affinamento del backlog);backlog grooming;16
+backlog regolato per il rischio;risk-adjusted backlog;12, 21
+basare le milestone sulla valutazione oggettiva di sistemi funzionanti (SAFe);Base milestones on objective evaluation of working systems;18
+baseline della schedulazione;schedule baseline;8
+beneficio;benefit;3
+blocker (impedimento che ferma del tutto un elemento di lavoro);blocker;6
+brainstorming;brainstorming;13
+budget al completamento (BAC);budget at completion;9
+build regolari (FDD);Regular Builds;18
+buone pratiche;good practice;19
+burndown (grafico del lavoro che resta);burndown;8, 12, 17
+burnup (grafico del lavoro completato rispetto al totale);burnup;8, 17
+business analysis (piano di);business analysis;7
+canali (business model canvas);channels;21
+caotico (dominio di Cynefin);chaotic;19
+carta del team;team charter;4, 11
+caso d’uso;use case;21
+chiarimento degli obiettivi (Drexler e Sibbet);goal clarification;19
+chiaro (dominio di Cynefin);clear;19
+chiudere il progetto o la fase (processo);Close Project or Phase;5
+ciclo di feedback;feedback loop;10
+ciclo PDCA (di Deming o di Shewhart);Plan-Do-Check-Act;13
+ciò che non sai di non sapere;unknown-unknowns;9, 12
+ciò che sai di non sapere;known-unknowns;9, 12
+coaching;coaching;4, 11, 19
+Codice etico e di condotta professionale del PMI;PMI Code of Ethics and Professional Conduct;2, 15
+coinvolgimento;engagement;5, 10
+collaborare / risolvere il problema;collaborate / problem solve;11
+collaborare (DSDM);Collaborate;18
+collaboratore capace ma prudente (D3);capable, but cautious contributor;19
+collegio di revisione delle controversie;dispute review board;14
+comitato direttivo;steering committee;6, 21
+comitato per il controllo delle modifiche (CCB);Change Control Board;6, 21
+compito;task;1
+complessità (VUCA);complexity;12
+complesso (dominio di Cynefin);complex;19
+complicato (dominio di Cynefin);complicated;19
+compressione per sovrapposizione delle attività;fast tracking;3, 8
+compromettere / riconciliare;compromise / reconcile;11
+comunicare in modo continuo e chiaro (DSDM);Communicate continuously and clearly;18
+comunicare la visione (Kotter, originale);Communicating the vision;19
+concentrarsi sul valore (secondo principio);Focus on value;3, 5
+concentrarsi sull’esigenza di business (DSDM);Focus on the business need;18
+concentrazione (Crystal);focus;18
+condividere (risposta a un’opportunità);share;12
+conferenza degli offerenti;bidder conference;14, 21
+conformità;compliance;15
+conformità normativa;regulatory compliance;13, 15
+confuso (dominio di Cynefin);confused;19
+conoscenza (ADKAR);Knowledge;19
+consapevolezza (ADKAR);Awareness;19
+consapevolezza di sé;self-awareness;11
+consapevolezza sociale;social awareness;11
+consegnare nei tempi (DSDM);Deliver on time;18
+consolidare i miglioramenti e produrre altro cambiamento (Kotter, originale);Consolidating improvements and producing still more change;19
+contenzioso giudiziario;litigation;14
+conto di controllo;control account;7, 9
+contratti a prezzo fisso;fixed price;14
+contratti a rimborso dei costi;cost reimbursable;14
+contratti basati sui risultati;outcome-based;14
+contratti intelligenti;smart contract;14
+controllare (DMAIC);Control;13
+controllo empirico del processo (LeSS);Empirical Process Control;18
+controllo qualità;quality control;13
+convalidare l’ambito (processo);Validate Scope;5, 7
+convincere (Hersey e Blanchard);selling;19
+corsi registrati da seguire in autonomia;on demand;1
+costi irrecuperabili;sunk costs;9
+costo della qualità (CoQ);cost of quality;13
+costo effettivo (AC);actual cost;9
+costo obiettivo (anche contratto a costo obiettivo);target cost;14
+costo più compenso di incentivo (CPIF);Cost Plus Incentive Fee;14
+costo più compenso fisso (CPFF);Cost Plus Fixed Fee;14
+costo più percentuale del costo (CPPC);Cost Plus Percentage of Cost;14
+costo più premio (CPAF);Cost Plus Award Fee;14
+costruire per incrementi con cicli di apprendimento rapidi e integrati (SAFe);Build incrementally with fast, integrated learning cycles;18
+costruire per incrementi da basi solide (DSDM);Build incrementally from firm foundations;18
+costruire team con autonomia e responsabilità (sesto principio);Build empowered teams;5, 16
+costruire una coalizione guida (Kotter, aggiornata);Build a guiding coalition;19
+costruzione della fiducia (Drexler e Sibbet);trust building;19
+creare un senso di urgenza (Kotter, versione originale e aggiornata);Establishing a sense of urgency, Create a sense of urgency;19
+creare una visione (Kotter, originale);Creating a vision;19
+cruscotto;dashboard;21
+curva S;S-curve;9, 21
+Daily Scrum;Daily Scrum;17
+dare autonomia al team;empowerment;11, 19
+dare per scontata la variabilità e tenere aperte le opzioni (SAFe);"Assume variability; preserve options";18
+dati sulle prestazioni del lavoro;work performance data;6
+Dato-Quando-Allora;Given-When-Then;17
+debito tecnico;technical debt;17
+decentrare le decisioni (SAFe);Decentralize decision-making;18
+deepfake;deepfake;15
+definire (DMAIC);Define;13
+definire l’ambito (processo);Define Scope;5, 7
+definitivo (modello di rilevanza);definitive;10
+definizione del flusso di lavoro (DoW);Definition of Workflow;17
+definizione del metodo (Crystal);methodology shaping;18
+definizione di «fatto» (DoD);Definition of Done;2, 17
+definizione di «pronto» (DoR);Definition of Ready;17
+"delegare (S4; anche nel modello di Hersey e Blanchard)";delegating;19
+desiderabile (MoSCoW);Could have;3, 7, 18
+desiderio (ADKAR);Desire;19
+design thinking;design thinking;4
+determinazione dell’esperto;expert determination;14
+Developers;Developers;17
+di più con meno (LeSS);More with LeSS;18
+di supporto (livello di coinvolgimento);supportive;10
+di valore (INVEST);Valuable;17
+diagramma di flusso;flowchart;21
+diagramma di flusso cumulativo (CFD);cumulative flow diagram;21
+dichiarazione del lavoro dell’approvvigionamento (SOW);procurement statement of work;14
+dichiarazione dell’ambito del progetto;project scope statement;7
+dimostrare controllo (DSDM);Demonstrate control;18
+dipendente (modello di rilevanza);dependent;10
+dipendenza discrezionale (logica preferenziale);discretionary, preferred logic, soft logic;8
+dipendenza obbligatoria (logica rigida);mandatory, hard logic;8
+dire (Hersey e Blanchard);telling;19
+dirigere (S1);directing;19
+discrezionale (modello di rilevanza);discretionary;10
+disordine (vecchio nome del dominio confuso di Cynefin);disorder;19
+distorsione;bias;15
+DMADV (variante del DMAIC per processi nuovi);Define, Measure, Analyze, Design, Verify;13
+documenti di gara;bid documents;14
+dog food (istogramma a cui mancano i valori vicini alla media);dog food;21
+domande di prova, non valutate;pretest;1
+dominante (modello di rilevanza);dominant;10
+domini di prestazione;performance domains;1, 5
+dominio (dell’ECO);domain;1
+doppio diamante;double diamond;11
+dormiente (modello di rilevanza);dormant;10
+DSDM;Dynamic Systems Development Method;18
+durata;duration;8
+efficienza del ciclo di processo (PCE);process cycle efficiency;20
+elaborato in modo progressivo;progressive elaboration;3
+elemento di lavoro;work item;17
+elemento estraneo (Satir);foreign element;19
+elicitare;elicit;7
+elicitare e analizzare i requisiti (processo);Elicit and Analyze Requirements;5, 7
+enabler (esempio di attività con cui si svolge un compito);enabler;1
+epica;epic;17
+escalation (portare una questione a un livello di autorità superiore);escalation;2, 6
+escalation (strategia di risposta alle minacce e alle opportunità);escalate;12
+escluso per ora (MoSCoW);Won’t have this time;3, 7, 18
+esegue (R della matrice RACI);Responsible;11
+esegui (PDCA);Do;13
+eseguire l’analisi dei rischi (processo);Perform Risk Analysis;5, 12
+esigente (modello di rilevanza);demanding;10
+Essential SAFe (configurazione di SAFe);Essential SAFe;18
+età dell’elemento;Work Item Age;17, 21
+evitare (risposta a una minaccia);avoid;12
+Executive Action Team (il ruolo dello Scrum Master per tutta l’organizzazione);Executive Action Team;18
+Executive MetaScrum (forum in cui la direzione esprime le priorità ai Product Owner);Executive MetaScrum;18
+far scorrere il valore senza interruzioni (SAFe);Make value flow without interruptions;18
+fase di fondazione (DSDM);Foundations;18
+fattori ambientali (EEF);enterprise environmental factors;4, 6
+feature (funzionalità);feature;17, 18
+filtro di idoneità;suitability filter;3, 18
+finanza (dominio);Finance;5, 9
+fine anticipata (EF);Early Finish;8
+fine di ciò che c’è adesso (Bridges);ending, losing, letting go;19
+fine-fine (FF);Finish to Finish;8
+fine-inizio (FS);Finish to Start;8
+fine posticipata (LF);Late Finish;8
+flussi di ricavi (business model canvas);revenue streams;21
+flusso del valore (SAFe);value stream;18
+flusso e teoria delle code (LeSS);Flow & Queueing Theory;18
+foglio di controllo;check sheet;13, 20
+fonte unica;sole source;14
+formare una coalizione guida forte (Kotter, originale);Forming a powerful guiding coalition;19
+formare una visione strategica (Kotter, aggiornata);Form a strategic vision;19
+formazione (categoria di PDU);Education;1
+formazione incrociata;cross-training;11
+forming (prima fase di Tuckman);forming;11
+fornitore (di un sistema di IA);provider;15
+forzare / dirigere;force / direct;11
+frasi brevi, senza parole inutili (le «5 C»);concise;10
+Full SAFe (configurazione di SAFe);Full SAFe;18
+funzionalità minima commerciabile (MMF);minimum marketable feature;16
+generare successi a breve termine (Kotter, aggiornata);Generate short-term wins;19
+gestione (rispetto alla leadership);management;11
+gestione del prodotto;product management;3
+gestione della configurazione (FDD);Configuration Management;18
+gestione delle relazioni;relationship management;11
+gestione per eccezione;management by exception;6
+gestire il coinvolgimento degli stakeholder (processo);Manage Stakeholder Engagement;5, 10
+gestire la conoscenza del progetto (processo);Manage Project Knowledge;5
+gestire l’assicurazione qualità (processo);Manage Quality Assurance;5, 13
+gestire le comunicazioni (processo);Manage Communications;5, 10
+gestire l’esecuzione del progetto (processo);Manage Project Execution;5
+gioco della pianificazione (XP);Planning Game;18
+giudizio esperto;expert judgment;8
+gold plating (aggiunte che nessuno ha chiesto);gold plating;6, 13, 19
+governance (dominio);Governance;5, 6
+grado;grade;13
+guida (livello di coinvolgimento);leading;10
+guidare il team (processo);Lead the Team;5
+guidare rispondendo dei risultati (quarto principio);Lead accountably;5
+idea trasformativa (Satir);transforming idea;19
+idee che si susseguono con logica (le «5 C»);coherent;10
+identificare gli stakeholder (processo);Identify Stakeholders;5, 10
+identificare i rischi (processo);Identify Risks;5, 12
+impegno (Drexler e Sibbet);commitment;19
+impegno (quantità di lavoro);effort;8
+impegno (Scrum);commitment;17
+impegno costante;level of effort;9
+impegno ripartito;apportioned effort;9
+importante (MoSCoW);Should have;3, 7, 18
+incertezza (dominio della 7ª edizione);Uncertainty;5
+incertezza (VUCA);uncertainty;12
+inconsapevole (livello di coinvolgimento);unaware;10
+incorporare la qualità (terzo principio);Embed quality, Embed Quality Into Processes and Deliverables;5, 13
+incremento;Increment;17
+indagine sulle attività dei project manager;job task analysis;1
+indicatore anticipatore;leading indicator;3, 9
+indicatore chiave di prestazione (KPI);key performance indicator;9
+indicatore ritardato;lagging indicator;3, 9
+indice di prestazione dei costi (CPI);cost performance index;9
+indice di prestazione della schedulazione (SPI);schedule performance index;9
+indice di prestazione per il completamento (TCPI);to-complete performance index;9
+indipendente (INVEST);Independent;17
+indispensabile (MoSCoW);Must have;3, 7, 18
+informazioni sulle prestazioni del lavoro;work performance information;6
+inizio anticipato (ES);Early Start;8
+inizio-fine (SF);Start to Finish;8
+inizio-inizio (SS);Start to Start;8
+inizio posticipato (LS);Late Start;8
+integrare e allineare i piani di progetto (processo);Integrate and Align Project Plans;5
+integrare la sostenibilità (quinto principio);Integrate sustainability;5, 7
+integrazione (Satir);practice and integration;19
+integrazione continua (XP);Continuous Integration;18
+integrazione del team;team augmentation;14
+invito a presentare offerte (IFB);Invitation for Bid;14
+ispezioni (FDD);Inspections;18
+istituzionalizzare i nuovi approcci (Kotter, originale);Institutionalizing new approaches;19
+istruzioni date all’IA;prompt;15
+JAD (workshop con utenti e sviluppatori);Joint Application Design;7
+Large Solution SAFe (configurazione di SAFe);Large Solution SAFe;18
+lavoro in coppia;pairing;16
+lavoro in corso (WIP);Work in Progress;8, 17
+legge di Parkinson;Parkinson’s Law;19
+LeSS;Large-Scale Scrum;18
+LeSS è Scrum (principio);Large-Scale Scrum is Scrum;18
+lettura guidata da titoli, elenchi e grafici (le «5 C»);controlling;10
+liberare la motivazione intrinseca dei lavoratori della conoscenza (SAFe);Unlock the intrinsic motivation of knowledge workers;18
+lista di controllo;checklist;12, 13
+lista di osservazione;watch list;12
+lista di sollecitazione;prompt list;12
+livellamento delle risorse;resource leveling;8
+livello attuale (C);current;10
+livello desiderato (D);desired;10
+Manifesto Agile;Manifesto for Agile Software Development;16
+mappa a corsie;swimlane diagram;20
+mappa del flusso del valore;value stream mapping;13, 20
+margine;slack;8
+margine libero;free float;8
+margine totale;total float;8
+matrice di assegnazione delle responsabilità (RAM);responsibility assignment matrix;11
+matrice di tracciabilità dei requisiti;Requirements Traceability Matrix;7
+matrice di valutazione del coinvolgimento;stakeholder engagement assessment matrix;10
+mentoring;mentoring;4, 11
+messa in uso di tutto insieme in una data;big bang;3
+metafora (XP);Metaphor;18
+metodo del diagramma delle precedenze (PDM);Precedence Diagramming Method;8
+metodo del percorso critico (CPM);Critical Path Method;8
+metriche di vanità;vanity metrics;9
+mettere gli altri in condizione di agire secondo la visione (Kotter, originale);Empowering others to act on the vision;19
+miglioramento continuo verso la perfezione (LeSS);Continuous Improvement Towards Perfection;18
+miglioramento del progetto (XP);Design Improvement;18
+migliorare (DMAIC);Improve;13
+migliorare (risposta a un’opportunità);enhance;12
+migliori pratiche;best practice;19
+minacce (SWOT);threats;20
+misurare (DMAIC);Measure;13
+mitigare (risposta a una minaccia);mitigate;12
+modellazione degli oggetti del dominio (FDD);Domain Object Modeling;18
+modello di prestazione del team (Drexler e Sibbet);Team Performance Model;19
+modello di rilevanza;salience model;10
+modello linguistico di grandi dimensioni (LLM);large language model;15
+modifiche di fatto;constructive changes;14
+monitorare e controllare la schedulazione (processo);Monitor and Control Schedule;5, 8
+monitorare e controllare l’ambito (processo);Monitor and Control Scope;5, 7
+monitorare e controllare le finanze (processo);Monitor and Control Finances;5, 9
+monitorare e controllare le prestazioni del progetto (processo);Monitor and Control Project Performance;5
+monitorare e controllare le risorse (processo);Monitor and Control Resourcing;5
+monitorare i rischi (processo);Monitor Risks;5, 12
+monitorare il coinvolgimento degli stakeholder (processo);Monitor Stakeholder Engagement;5, 10
+monitorare le comunicazioni (processo);Monitor Communications;5, 10
+negoziabile (INVEST);Negotiable;17
+neutrale (livello di coinvolgimento);neutral;10
+noleggiare o comprare;lease or buy;14
+non compromettere mai la qualità (DSDM);Never compromise quality;18
+norming (terza fase di Tuckman);norming;11
+nuovo inizio (Bridges);new beginning;19
+obiettivi e risultati chiave (OKR);Objectives and Key Results;18
+opportunità (SWOT);opportunities;20
+ordine di acquisto;purchase order;14
+ordine di grandezza approssimativo (ROM);rough order of magnitude;9
+organizzarsi attorno al valore (SAFe);Organize around value;18
+orientamento (Drexler e Sibbet);orientation;19
+orientamento allo scopo;for-purpose orientation;4
+ovvio (nome intermedio del dominio chiaro di Cynefin);obvious;19
+pacchetto di lavoro;work package;7
+pacchetto di pianificazione;planning package;7
+padronanza;mastery;19
+partecipare (Hersey e Blanchard);participating;19
+partner chiave (business model canvas);key partnerships;21
+pensiero centrato sul cliente (LeSS);Customer-Centric Thinking;18
+pensiero Lean (LeSS);Lean Thinking;18
+pensiero sistemico (LeSS);Systems Thinking;18
+percepisci, analizzi, rispondi;sense-analyze-respond;19
+percepisci, classifichi, rispondi;sense-categorize-respond;19
+percorso critico;critical path;8
+percorso post-diploma di livello associate;associate;1
+performing (quarta fase di Tuckman);performing;11
+pericoloso (modello di rilevanza);dangerous;10
+periodo di recupero;payback period;9, 20
+persona che rivede, convalida e corregge i risultati dell’IA;human in the loop;15
+Persone (dominio);People;1
+persone «a T»;T-shaped;16
+PERT (media pesata della stima a tre punti);Program Evaluation and Review Technique;8
+pianifica (PDCA);Plan;13
+pianificare e ottenere successi a breve termine (Kotter, originale);Planning for and creating short-term wins;19
+pianificare il coinvolgimento degli stakeholder (processo);Plan Stakeholder Engagement;5, 10
+pianificare la gestione dei rischi (processo);Plan Risk Management;5, 12
+pianificare la gestione della schedulazione (processo);Plan Schedule Management;5, 8
+pianificare la gestione dell’ambito (processo);Plan Scope Management;5, 7
+pianificare la gestione delle comunicazioni (processo);Plan Communications Management;5, 10
+pianificare la gestione delle risorse (processo);Plan Resource Management;5
+pianificare la gestione finanziaria (processo);Plan Financial Management;5, 9
+pianificare la strategia di approvvigionamento (processo);Plan Sourcing Strategy;5, 14
+pianificare le risposte ai rischi (processo);Plan Risk Responses;5, 12
+pianificazione a ondate;rolling wave planning, rolling wave;7, 8, 16
+pianificazione lampo (Crystal);blitz planning;18
+piano dei rilasci;release planning;8
+piano di coinvolgimento degli stakeholder;stakeholder engagement plan;10
+piano di gestione dei benefici;benefits management plan;3
+piano di gestione dei costi;cost management plan;9
+piano di gestione della schedulazione;schedule management plan;8
+piano di gestione delle comunicazioni;communications management plan;10
+piano di gestione delle risorse;resource management plan;11
+piano di riserva;fallback plan;12
+piccola (INVEST);Small;17
+piccoli rilasci (XP);Small Releases;18
+PMO d’impresa (EPMO);enterprise PMO;4
+Portfolio SAFe (configurazione di SAFe);Portfolio SAFe;18
+pratiche nuove;novel;19
+previsione;forecasting;20
+prezzo fisso con adeguamento economico (FP-EPA);Fixed Price with Economic Price Adjustment;14
+prezzo fisso con incentivo (FPIF);Fixed Price Incentive Fee;14
+prezzo fisso non soggetto ad adeguamento (FFP);Firm Fixed Price;14
+prezzo massimo, tetto;ceiling price;14
+prezzo obiettivo;target price;14
+principiante entusiasta (D1);enthusiastic beginner;19
+Processi (dominio);Process;1
+processi (i 40 della PMBOK Guide 8ª edizione);processes;5
+prodotto minimo funzionante (MVP);minimum viable product;3, 16
+Product Backlog;Product Backlog;17
+Product Goal (impegno del Product Backlog);Product Goal;17
+Product Owner;Product Owner;16, 17
+produrre o acquistare;make or buy;3, 14
+progettare (attività di base di XP);designing;18
+progettazione, gara, realizzazione;design-bid-build;14
+progettazione e realizzazione insieme;design-build;14
+progettazione semplice (XP);Simple Design;18
+programma d’esame (ECO);Examination Content Outline;1
+programmazione in coppia (XP);Pair Programming;18
+project charter;project charter;4, 6
+propensione al rischio;risk appetite;12
+proposte di valore (business model canvas);value propositions;21
+proprietà collettiva del codice (XP);Collective Code Ownership;18
+proprietà individuale delle classi (FDD);Individual Class Ownership;18
+prova di fattibilità;proof of concept;3
+provare il codice (attività di base di XP);testing;18
+pugno a cinque;fist of five;11, 20
+punti di debolezza (SWOT);weaknesses;20
+punti di forza (SWOT);strengths;20
+punti storia;story point;8, 17
+punto di assunzione totale (PTA);point of total assumption;14
+QFD (dalla «voce del cliente» ai requisiti);Quality Function Deployment;7
+questione aperta;issue;2, 6, 12
+quota di condivisione;share ratio;14
+radiatore di informazioni;information radiator;10, 16, 21
+rapporto benefici-costi (BCR);benefit-cost ratio;9, 20
+rapporto contrattuale diretto;privity of contract;14
+realizzatore autonomo (D4);self-reliant achiever;19
+reclamo;claim;14
+registro degli stakeholder;stakeholder register;10
+registro dei rischi;risk register;12
+registro delle ipotesi;assumption log;6, 21
+registro delle issue;issue log;6, 21
+registro delle modifiche;change log;6, 21
+regolamento sull’intelligenza artificiale;Artificial Intelligence Act;15
+regole di base;ground rules;11
+relazioni con i clienti (business model canvas);customer relationships;21
+rendere possibile l’azione rimuovendo le barriere (Kotter, aggiornata);Enable action by removing barriers;19
+rendere stabile il cambiamento (Kotter, aggiornata);Institute change;19
+report sui rischi;risk report;12
+report sulle prestazioni del lavoro;work performance reports;6
+resistente (livello di coinvolgimento);resistant;10
+responsabile dei benefici;benefit owner;3
+responsabile delle operazioni;operations manager;4
+responsabile funzionale;functional manager;4
+responsabilità (Scrum);accountabilities;17
+restituzione alla professione (categoria di PDU);Giving Back;1
+revisione (OSCAR);Review;19
+revisione del progetto;project review;21
+revisione di fase;phase gate, stage gate, kill point;3, 6
+revisione di progetto tecnico;design review;13
+revisione tra pari;peer review;13
+richiesta di informazioni (RFI);Request for Information;14
+richiesta di proposta (RFP);Request for Proposal;14
+richiesta di quotazione (RFQ);Request for Quotation;14
+riferimenti esterni (benchmark);benchmark;8, 20
+rinforzo (ADKAR);Reinforcement;19
+rinnovamento (Drexler e Sibbet);renewal;19
+riorganizzazione del codice;refactoring;17, 18
+rischio (dominio);Risk;5, 12
+rischio complessivo del progetto;overall project risk;12
+riserva di gestione;management reserve;9
+riserva per contingenze;contingency reserve;9, 12
+risoluzione alternativa delle controversie (ADR);alternative dispute resolution;14
+risorse (dominio);Resources;5, 11
+risorse chiave (business model canvas);key resources;21
+risponde (A della matrice RACI);Accountable;11
+risultato (OSCAR);Outcome;19
+ritardo (tra due attività);lag;8
+ritirarsi / evitare;withdraw / avoid;11
+ritmo sostenibile (XP);Sustainable Pace;18
+riunione di avvio;kick-off meeting;21
+riunione quotidiana;stand-up;16
+riunione sullo stato di avanzamento;status meeting;21
+rivalutazione dei rischi;risk reassessment;12
+SAFe «di base»;Core SAFe;18
+salute e sicurezza (delle persone);health and safety;15
+Scaled Daily Scrum (incontro quotidiano dello Scrum of Scrums);Scaled Daily Scrum;18
+scegli il tuo modo di lavorare (WoW);choose your WoW, way of working;18
+scelte e conseguenze (OSCAR);Choices and consequences;19
+schedulazione (dominio);Schedule;5, 8
+sciame;swarming;16, 17
+scope creep (ambito che cresce fuori dal controllo delle modifiche);scope creep;6, 7
+scopo evidente e linguaggio adatto a chi legge (le «5 C»);clear;10
+scrivere il codice (attività di base di XP);coding;18
+Scrum Master;Scrum Master;16, 17
+Scrum Team;Scrum Team;17
+segmenti di clienti (business model canvas);customer segments;21
+segnale di allarme;trigger;12
+semplice (vecchio nome del dominio chiaro di Cynefin);simple;19
+senza errori di grammatica e di ortografia (le «5 C»);correct;10
+servant leader (leader al servizio del team);servant-leader;11, 16
+sfruttare (risposta a un’opportunità);exploit;12
+sicurezza (di informazioni, sistemi, beni e accessi);security;15
+significativi (variante della M di SMART);meaningful;9
+sindrome dello studente;student syndrome;19
+situazione (OSCAR);Situation;19
+SMART: specifici, misurabili, raggiungibili, pertinenti, definiti nel tempo;specific, measurable, achievable, relevant, time-bound;9
+soglia di rischio;risk threshold;12
+soluzione alternativa;workaround;6, 12
+sondi, percepisci, rispondi;probe-sense-respond;19
+sostenere (S3);supporting;19
+sostenere l’accelerazione (Kotter, aggiornata);Sustain acceleration;19
+SOW di prestazione;performance SOW;14
+SOW di progetto;design SOW;14
+SOW funzionale;functional SOW;14
+spike (elemento di ricerca con un limite di tempo);spike;12, 17
+spingere (dal piano);push;17
+spreco;muda;20
+Sprint;Sprint;17
+Sprint Backlog;Sprint Backlog;17
+Sprint Goal (impegno dello Sprint Backlog);Sprint Goal;17
+Sprint Planning;Sprint Planning;17
+Sprint Retrospective;Sprint Retrospective;17
+Sprint Review;Sprint Review;17
+stakeholder (dominio);Stakeholders;5, 10
+standard di codifica (XP);Coding Standard;18
+stima a tre punti;three-point estimating;8, 12
+stima al completamento (EAC);estimate at completion;9
+stima analoga;analogous estimating;8, 9
+stima dal basso;bottom-up estimating;7, 8, 9
+stima definitiva;definitive estimate;9
+stima di budget;budget estimate;9
+stima indipendente;independent estimate;14
+stima parametrica;parametric estimating;8, 9
+stima per affinità;affinity estimating;17
+stima per il completamento (ETC);estimate to complete;9
+stima per taglie;T-shirt sizing;8, 17
+stimabile (INVEST);Estimable;17
+stimare i costi (processo);Estimate Costs;5, 9
+stimare le risorse (processo);Estimate Resources;5
+storming (seconda fase di Tuckman);storming;11
+struttura dei costi (business model canvas);cost structure;21
+struttura di scomposizione dei rischi (RBS dei rischi);risk breakdown structure;11, 12
+struttura di scomposizione del lavoro (WBS);Work Breakdown Structure;7, 11
+struttura di scomposizione delle risorse (RBS);resource breakdown structure;11
+struttura di scomposizione organizzativa (OBS);Organizational Breakdown Structure;10, 11
+studia (variante PDSA);Study;13
+sviluppare il budget (processo);Develop Budget;5, 9
+sviluppare in modo iterativo (DSDM);Develop iteratively;18
+sviluppare la schedulazione (processo);Develop Schedule;5, 8
+sviluppare la struttura dell’ambito (processo);Develop Scope Structure;5, 7
+sviluppo guidato dai test (TDD);Test-Driven Development;17, 18
+sviluppo guidato dal comportamento (BDD);Behaviour-Driven Development;17
+sviluppo per funzionalità (FDD);Developing by Feature;18
+tailoring (adattamento deliberato dell’approccio al progetto);tailoring;3, 5
+tasso di consumo;burn rate;9
+tasso interno di rendimento (TIR);internal rate of return (IRR);9, 20
+team (dominio della 7ª edizione);Team;5
+team completo (XP);Whole Team;18
+team facilitator (ruolo di facilitazione del team);team facilitator;16
+team lead (ruolo di facilitazione del team);team lead;16
+team nello stesso luogo, colocato;co-located;10, 11
+team per funzionalità (FDD);Feature Teams;18
+tempestivi (variante della T di SMART);timely;9
+tempo di attraversamento;lead time;9, 17, 20, 21
+tempo di ciclo;cycle time;9, 17, 21
+tempo e materiali (T&M);time and materials;14
+tempo e materiali con tetto;not-to-exceed;14
+termini di riferimento (TOR);terms of reference;14
+test del cliente (XP);Customer Tests;18
+throughput (lavoro completato per unità di tempo);throughput;9, 17, 21
+timebox (limite fisso di tempo di un ciclo o di un evento);timebox, timeboxing;8, 16, 17, 18
+tirare (principio Lean);pull;13, 17
+titolare del rischio;risk owner;12
+tolleranza al rischio;risk tolerance;12
+trasferire (risposta a una minaccia);transfer;12
+trasformatore generativo pre-addestrato (GPT);Generative Pre-trained Transformer;15
+trasparenza (LeSS);Transparency;18
+triplice vincolo;triple constraint;3, 18
+tutela delle risorse;stewardship;15
+ufficio di gestione dei progetti (PMO);project management office;4
+unità di sviluppo professionale (PDU);Professional Development Units;1
+user story;user story;7, 17
+utile obiettivo, compenso obiettivo;target profit, target fee;14
+valore;value;3
+valore attuale netto (VAN);net present value (NPV);9, 20
+valore di business;business value;3
+valore guadagnato (EV);earned value;9
+valore guadagnato, tecnica del (EVM);earned value management;9
+valore monetario atteso (EMV);expected monetary value;9, 12, 20
+valore pianificato (PV);planned value;9
+valutare e attuare le modifiche (processo);Assess and Implement Changes;5
+varianza al completamento (VAC);variance at completion;9
+varianza dei costi (CV);cost variance;9
+varianza della schedulazione (SV);schedule variance;9
+vecchio status quo (Satir);late status quo;19
+venditore;seller;14
+verifica (PDCA);Check;13
+verifica dei risultati;check results;5
+verificabile (INVEST);Testable;17
+viene consultato (C della matrice RACI);Consulted;11
+viene informato (I della matrice RACI);Informed;11
+vincoli in competizione;competing constraints;3
+visibilità di avanzamento e risultati (FDD);Visibility of Progress and Results;18
+volatilità (VUCA);volatility;12
+zona di possibile accordo (ZOPA);zone of possible agreement;14
+zona neutra (Bridges);neutral zone;19

@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 22 – Ripasso finale
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap22.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 22)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Sto facendo il ripasso finale. Interrogami sulle formule, una famiglia alla volta: schedulazione; selezione dei progetti, stime e budget; valore guadagnato; rischio; qualità; comunicazione, Agile e flusso; approvvigionamenti; metodi di analisi e decisione. Per ogni famiglia spiegami in modo semplice quando si usa ciascuna formula, poi dammi un caso numerico nuovo con numeri piccoli e chiedimi risultato e lettura del risultato. Mostra la formula e ogni passaggio solo dopo la mia risposta. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Formule con le Tabelle 22.4-22.11; casi con la prova lampo della Tabella 22.12; errori sulla scheda dello Strumento 22.2, analizzati come nel paragrafo 22.6.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 22
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 22, ripasso finale, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni famiglia di formule di’ quando si usa e ripeti passaggio per passaggio il calcolo delle fonti; per ogni altro argomento dai una spiegazione semplice e un errore da evitare. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Le formule con le Tabelle 22.4-22.11; la mappa dei compiti con le Tabelle 22.1-22.3; l’ultima settimana con lo Strumento 22.1. Annota ogni frase che non ritrovi nel capitolo. Rinvio. Capitolo 22; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 22
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 22 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 22 per chi prepara l’esame PMP. Mostra il ciclo di studio delle ultime settimane, poi la prova lampo: un calcolo per ogni famiglia di formule. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Mostra ogni calcolo con i numeri delle fonti, passaggio per passaggio. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. Il ciclo con la Figura 22.1; ogni calcolo con la Tabella 22.12 e con il formulario (Tabelle 22.4-22.11). Nel video non deve comparire nessun numero che non trovi nelle fonti. Rinvio. Paragrafi 22.3-22.5.
+
+------------------------------------------------------------
+Presentazione del capitolo 22
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 22 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 22. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti gli otto paragrafi del capitolo, dal 22.1 al 22.8; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. Le famiglie di formule con le Tabelle 22.4-22.11. Rinvio. Capitolo 22, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 22
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per termini e formule, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 22 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 22, ricavate da queste fonti. Flashcard: sul fronte una formula o un termine del glossario; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi casi numerici nuovi, uno per famiglia di formule, e brevi scenari sull’ultima settimana e sul giorno dell’esame, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; le formule con le Tabelle 22.4-22.11; i casi con la prova lampo della Tabella 22.12; i termini con la Tabella 22.17. Rifai tu ogni calcolo. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 22; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

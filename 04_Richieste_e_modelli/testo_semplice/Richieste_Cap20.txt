@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 20 – Metodi di analisi e decisione
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap20.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 20)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Spiegami in modo semplice i metodi di analisi e decisione: SWOT con le strategie incrociate, benchmarking, misure di giustificazione economica, analisi delle alternative e make or buy, analisi decisionale multicriterio, analisi delle ipotesi e dei vincoli, regressione, metodi di previsione, analisi dei processi e mappa del flusso del valore. Fammi un esempio di scelta tra due alternative con una matrice a punteggi pesati, mostrando i calcoli. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Metodi con le Tabelle 20.2 e 20.3; misure economiche con la Tabella 20.7; punteggi pesati con la Tabella 20.9; previsioni con la Tabella 20.13; mappa del flusso del valore con il paragrafo 20.13 e lo Strumento 20.4.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 20
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 20, metodi di analisi e decisione, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni metodo di’ a quale domanda risponde, dai un esempio di progetto e un errore da evitare. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Metodi con la Tabella 20.2; dalla domanda al metodo con la Tabella 20.3; misure economiche con la Tabella 20.7. Annota ogni frase che non ritrovi nel capitolo. Rinvio. Capitolo 20; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 20
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 20 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 20 per chi prepara l’esame PMP. Mostra la SWOT e le strategie incrociate dell’esempio delle fonti, poi la mappa del flusso del valore delle richieste di modifica. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Mostra i calcoli della matrice dei punteggi pesati e della regressione con i numeri delle fonti, passaggio per passaggio. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. La SWOT con le Tabelle 20.4 e 20.5; i punteggi pesati con la Tabella 20.9; la regressione con la Tabella 20.12 e la Figura 20.1; la mappa del flusso del valore con la Figura 20.3 e la Tabella 20.14. Nel video non deve comparire nessun numero che non trovi nelle fonti. Rinvio. Paragrafi 20.4, 20.8, 20.10 e 20.13; formulario, Tabelle 22.5 e 22.11.
+
+------------------------------------------------------------
+Presentazione del capitolo 20
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 20 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 20. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti i quattordici paragrafi del capitolo, dal 20.1 al 20.14; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. Le formule delle diapositive si controllano con le Tabelle 22.5 e 22.11. Rinvio. Capitolo 20, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 20
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per termini e formule, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 20 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 20, ricavate da queste fonti. Flashcard: sul fronte un metodo o una formula, come strategia WO, benchmarking, VAN, R² o efficienza del ciclo di processo; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi scenari di progetto in cui scegliere il metodo adatto alla domanda o leggere il risultato di un calcolo, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; la scelta del metodo con lo Strumento 20.1 e la Tabella 20.3; le misure economiche con la Tabella 20.7; le previsioni con la Tabella 20.13; le formule con le Tabelle 22.5 e 22.11. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 20; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

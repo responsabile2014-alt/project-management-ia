@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 8 – Schedulazione
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap08.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 8)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Spiegami in modo semplice la schedulazione: le quattro relazioni logiche, i tipi di dipendenza, le stime a tre punti, il percorso critico con margine totale e margine libero, la differenza tra livellamento e appianamento delle risorse e tra crashing e fast tracking. Fammi un esempio con una rete di cinque attività e numeri piccoli, mostrando passaggio in avanti e all’indietro e dicendomi se conti il primo giorno come 0 o come 1. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Relazioni e dipendenze con le Tabelle 8.3 e 8.4; stime con le Tabelle 8.5 e 8.6; formule e convenzione del primo giorno con la Tabella 8.7 e lo Strumento 8.2; risorse con la Tabella 8.13; compressione con la Tabella 8.14; formulario con la Tabella 22.4.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 8
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 8, schedulazione, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni concetto dai una definizione semplice e un errore da evitare; quando la scheda distingue il contesto predittivo da quello Agile, riporta la differenza con le sue parole. Se aggiungi un esempio tuo, di’ che è un esempio inventato e non usare numeri che non sono nelle fonti. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Relazioni e dipendenze con le Tabelle 8.3 e 8.4; stime con la Tabella 8.5; compressione con la Tabella 8.14; formule nelle due convenzioni con la Tabella 8.7. Annota ogni frase che non ritrovi nel capitolo. Rinvio. Capitolo 8; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 8
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 8 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 8 per chi prepara l’esame PMP. Mostra la rete delle attività dell’esempio delle fonti: il passaggio in avanti, il passaggio all’indietro, i margini e il percorso critico, attività per attività. Poi mostra la differenza tra crashing e fast tracking. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Mostra anche la stima a tre punti con i numeri delle fonti, passaggio per passaggio, e di’ se il primo giorno è contato come 0 o come 1. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. Le date con le Tabelle 8.9 e 8.10; margini e percorso critico con la Tabella 8.11 e la Figura 8.3; la stima a tre punti con la Tabella 8.6. Nel video non deve comparire nessun numero che non trovi nelle fonti. Rinvio. Paragrafi 8.6 e 8.7; formulario della schedulazione, Tabella 22.4.
+
+------------------------------------------------------------
+Presentazione del capitolo 8
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 8 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 8. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti i quindici paragrafi del capitolo, dall’8.1 all’8.15; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. Le formule delle diapositive si controllano con la Tabella 22.4. Rinvio. Capitolo 8, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 8
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per termini e formule, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 8 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 8, ricavate da queste fonti. Flashcard: sul fronte un termine o una formula, come margine libero, relazione inizio-inizio, stima PERT, livellamento delle risorse o fast tracking; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi scenari di progetto, predittivi e Agile, su ritardi, risorse contese e compressione della schedulazione, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; le formule con la Tabella 8.7 e con il formulario della schedulazione (Tabella 22.4); la convenzione del primo giorno con lo Strumento 8.2; le risorse con la Tabella 8.13. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 8; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

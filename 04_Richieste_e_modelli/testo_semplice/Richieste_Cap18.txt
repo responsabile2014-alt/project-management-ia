@@ -1,0 +1,71 @@
+﻿Le richieste per studiare con l’intelligenza artificiale
+
+Materiale scaricabile del libro «Project management con l’intelligenza artificiale» di Tania Cilio. Ogni richiesta è scritta per intero ed è pronta da copiare. Per i paragrafi, le tabelle e le figure citate rinvia sempre al libro.
+
+Nelle conversazioni incolla prima le regole dello Strumento 23.4: sono nel file Richieste_23_e_regole.txt, in questa cartella.
+
+============================================================
+Capitolo 18 – Altri framework, scaling e passaggio all’Agile
+============================================================
+
+Fonti del taccuino: la scheda di ripasso «Scheda_ripasso_Cap18.pdf» e, quando l’hai cominciata, la tua scheda degli errori.
+
+------------------------------------------------------------
+Ripassa con l’IA (dal capitolo 18)
+------------------------------------------------------------
+
+Testo da copiare.
+
+Spiegami in modo semplice gli altri framework Agile e lo scaling: Extreme Programming con valori e pratiche, Feature-Driven Development, Crystal, DSDM, Disciplined Agile; poi Scrum of Scrums, LeSS e SAFe e come si sceglie tra loro; infine come si valuta la cultura e si pianifica il passaggio all’Agile. Fammi un esempio di un’organizzazione con cinque team che devono coordinarsi. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
+
+Controllo. Framework con la Tabella 18.2; valori e pratiche XP con le Tabelle 18.3 e 18.4; principi DSDM con la Tabella 18.7; scaling con la Tabella 18.10 e lo Strumento 18.1; cultura e passaggio all’Agile con le Tabelle 18.13-18.15.
+
+------------------------------------------------------------
+Riassunto audio del capitolo 18
+------------------------------------------------------------
+
+Quando usarla. Dopo aver studiato il capitolo, per riascoltarlo quando non puoi leggere. Nello Studio scegli Audio Overview, lingua italiana, formato predefinito.
+
+Testo da copiare.
+
+Sei un docente che prepara all’esame PMP. Le fonti di questo taccuino sono la scheda di ripasso del capitolo 18, altri framework, scaling e passaggio all’Agile, ed eventualmente la mia scheda degli errori. Riassumi in italiano il capitolo seguendo l’ordine dei paragrafi. Per ogni framework dai una definizione semplice, un esempio di quando conviene e un errore da evitare. Ripeti il termine inglese accanto a quello italiano. Usa solo le fonti caricate: se un punto non c’è, dillo. Non citare e non ricostruire domande di esami reali.
+
+Che cosa controllare. Framework con la Tabella 18.2; valori e pratiche XP con le Tabelle 18.3 e 18.4; principi DSDM con la Tabella 18.7. Annota ogni frase che non ritrovi nel capitolo. Rinvio. Capitolo 18; Strumento 23.2.
+
+------------------------------------------------------------
+Riassunto video del capitolo 18
+------------------------------------------------------------
+
+Quando usarla. Prima del ripasso del capitolo, per seguire con le immagini la sequenza degli argomenti. Nello Studio scegli Video Overview, formato Explainer, lingua italiana.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 18 ed eventualmente la mia scheda degli errori. Crea un video di ripasso in italiano sul capitolo 18 per chi prepara l’esame PMP. Mostra le cinque attività dell’FDD, il triangolo tradizionale e quello invertito del DSDM e lo Scrum of Scrums a livelli. Chiudi con il confronto tra Scrum of Scrums, LeSS e SAFe. Usa schemi semplici e scritte in italiano, con i termini inglesi tra parentesi. Usa solo le fonti del taccuino e non aggiungere dati.
+
+Che cosa controllare. L’FDD con la Figura 18.1; il DSDM con la Figura 18.2; lo Scrum of Scrums con la Figura 18.3; il confronto con la Tabella 18.10. Rinvio. Paragrafi 18.3, 18.5, 18.8 e 18.11.
+
+------------------------------------------------------------
+Presentazione del capitolo 18
+------------------------------------------------------------
+
+Quando usarla. All’inizio del ripasso, per vedere la struttura del capitolo. Nello Studio scegli Slide Deck, lingua italiana, e attiva la revisione della scaletta.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 18 ed eventualmente la mia scheda degli errori. Crea una presentazione di ripasso in italiano sul capitolo 18. Una diapositiva per ogni paragrafo, con il titolo del paragrafo, al massimo quattro punti chiave e una riga finale «All’esame» con l’errore da evitare. Termini inglesi tra parentesi. Stile sobrio, in bianco e nero o in grigio, leggibile anche stampato. Usa solo le fonti del taccuino.
+
+Che cosa controllare. Nella scaletta, prima di generare, ci devono essere tutti i sedici paragrafi del capitolo, dal 18.1 al 18.16; ogni punto chiave si deve ritrovare nel paragrafo corrispondente. Il piano di passaggio con le Tabelle 18.14-18.16. Rinvio. Capitolo 18, titoli dei paragrafi; riquadro «In breve».
+
+------------------------------------------------------------
+Flashcard e quiz del capitolo 18
+------------------------------------------------------------
+
+Quando usarla. Dopo audio e video: le flashcard per i termini, il quiz per gli scenari. Comincia con la difficoltà media e passa poi alla difficile.
+
+Testo da copiare.
+
+Le fonti di questo taccuino sono la scheda di ripasso del capitolo 18 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 18, ricavate da queste fonti. Flashcard: sul fronte un termine, come programmazione in coppia, MoSCoW, timebox, ART o PI Planning; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi scenari di organizzazioni con più team o in passaggio all’Agile, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
+
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; le situazioni tipiche con la Tabella 18.12; lo scaling con la Tabella 18.10 e lo Strumento 18.1; gli errori del passaggio con la Tabella 18.15; la capacità di un timebox con la Tabella 22.9. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 18; Strumento 22.2.
+
+© 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.
