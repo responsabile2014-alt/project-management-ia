@@ -18,7 +18,7 @@ Testo da copiare.
 
 Spiegami in modo semplice come si lavora con gli stakeholder: identificarli, registrarli, classificarli con griglie e modelli, valutarne il coinvolgimento sui cinque livelli e gestirne le aspettative. Poi la comunicazione: piano, modello emittente-ricevente, metodi interattivo, push e pull, numero dei canali. Fammi un esempio con quattro stakeholder di un progetto inventato. Usa come riferimento la PMBOK Guide 8ª edizione e l’ECO 2026; se su un punto non sei sicuro, dimmelo invece di inventare. Poi fammi tre domande di verifica nuove, scritte da te e mai prese da esami reali, una alla volta: aspetta la mia risposta e correggimi.
 
-Controllo. Griglie con la Tabella 10.5 e la Figura 10.2; livelli di coinvolgimento con la Tabella 10.7; modello di comunicazione con la Figura 10.3; metodi con la Tabella 10.11; canali n × (n − 1) ÷ 2 con il paragrafo 10.11.
+Controllo. Griglie con la Tabella 10.5 e la Figura 10.2; livelli di coinvolgimento con la Tabella 10.7; modello di comunicazione con la Figura 10.3; metodi con la Tabella 10.11; canali n × (n − 1) ÷ 2 con il paragrafo 10.11.
 
 ------------------------------------------------------------
 Riassunto audio del capitolo 10
@@ -66,6 +66,6 @@ Testo da copiare.
 
 Le fonti di questo taccuino sono la scheda di ripasso del capitolo 10 ed eventualmente la mia scheda degli errori. Crea domande di ripasso nuove sul capitolo 10, ricavate da queste fonti. Flashcard: sul fronte un termine o una formula, come registro degli stakeholder, livello di coinvolgimento, comunicazione pull o numero dei canali; sul retro la definizione in una frase, il termine inglese e il paragrafo della fonte. Quiz: brevi scenari di progetto, predittivi e Agile, su stakeholder resistenti, aspettative e scelta del metodo di comunicazione, con quattro opzioni e la spiegazione di ogni opzione. Non riprodurre domande di esami reali né di raccolte di domande.
 
-Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; i livelli con la Tabella 10.7; la matrice compilata con la Tabella 10.8; i metodi con la Tabella 10.11; i canali n × (n − 1) ÷ 2 con il paragrafo 10.11 e la Tabella 22.9. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 10; Strumento 22.2.
+Che cosa controllare. Ogni spiegazione deve indicare il paragrafo; i livelli con la Tabella 10.7; la matrice compilata con la Tabella 10.8; i metodi con la Tabella 10.11; i canali n × (n − 1) ÷ 2 con il paragrafo 10.11 e la Tabella 22.9. Se una risposta del quiz contraddice il capitolo, vale il capitolo e annoti il punto. Rinvio. Capitolo 10; Strumento 22.2.
 
 © 2026 Tania Cilio. Le schede di ripasso, le richieste e i modelli scaricabili dalla pagina dei materiali sono © 2026 Tania Cilio. L’autrice autorizza chi ha acquistato il libro a scaricarli, stamparli e caricarli in strumenti di intelligenza artificiale, come Gemini Notebook, ChatGPT, Claude o Gemini, solo per il proprio studio personale, in taccuini e conversazioni privati. Non è consentito pubblicarli, condividerli, anche tramite taccuini pubblici o link, rivenderli o usarli in corsi o materiali di altri. L’autorizzazione riguarda solo questi file, non il testo del libro.

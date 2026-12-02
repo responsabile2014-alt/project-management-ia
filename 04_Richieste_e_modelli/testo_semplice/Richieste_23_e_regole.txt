@@ -82,7 +82,7 @@ Testo da copiare.
 
 Interrogami sul capitolo 10 del mio libro: stakeholder e comunicazione. Scrivi domande nuove, inventate da te, mai domande di esami reali. Una domanda alla volta: aspetta la mia risposta prima di passare alla successiva. Alterna domande di definizione e brevi scenari, predittivi e Agile. Dopo ogni mia risposta dimmi se è corretta, spiegami perché in tre righe e indicami l’argomento da ripassare. Dopo dieci domande fammi un riepilogo dei miei errori per argomento.
 
-Che cosa controllare. Ogni correzione con il paragrafo: griglie di classificazione (Tabella 10.5), livelli di coinvolgimento (Tabella 10.7), metodi di comunicazione (Tabella 10.11), numero dei canali n × (n − 1) ÷ 2 (paragrafo 10.11). Se la correzione e il libro non coincidono, segni la domanda e la verifichi. Rinvio. Capitolo 10; Strumento 22.2.
+Che cosa controllare. Ogni correzione con il paragrafo: griglie di classificazione (Tabella 10.5), livelli di coinvolgimento (Tabella 10.7), metodi di comunicazione (Tabella 10.11), numero dei canali n × (n − 1) ÷ 2 (paragrafo 10.11). Se la correzione e il libro non coincidono, segni la domanda e la verifichi. Rinvio. Capitolo 10; Strumento 22.2.
 
 ------------------------------------------------------------
 Richiesta 23.8 – Analizza il mio errore con il metodo in sei passaggi
@@ -146,11 +146,11 @@ Testo da copiare.
 
 Controlla un mio calcolo di valore guadagnato. Dati alla data di stato: BAC 228.000 euro, PV 100.000, EV 90.000, AC 108.000. Lo scenario dice che la data di fine non può cambiare, quindi uso la stima al completamento che tiene conto di costi e schedulazione. Il mio calcolo:
 
-CPI = 90.000 ÷ 108.000
+CPI = 90.000 ÷ 108.000
 
-SPI = 90.000 ÷ 100.000
+SPI = 90.000 ÷ 100.000
 
-EAC = 108.000 + (228.000 − 90.000) ÷ (CPI × SPI) = 292.000 euro
+EAC = 108.000 + (228.000 − 90.000) ÷ (CPI × SPI) = 292.000 euro
 
 Dimmi se il risultato è corretto e, se non lo è, in quale passaggio sta l’errore. Scrivi la formula che usi e ogni passaggio con i numeri, nell’ordine delle operazioni.
 
@@ -230,7 +230,7 @@ Quando usarla. Quando fissi la data dell’esame. Le ore e le settimane sono que
 
 Testo da copiare.
 
-Mancano 6 settimane all’esame e posso studiare 10 ore a settimana. Preparami un piano con questo ciclo: ripasso per dominio in proporzione ai pesi Persone 33%, Processi 41%, Ambiente di business 26%; tre simulazioni complete da 260 minuti, cioè 240 minuti di esame più due pause da 10 minuti; un’analisi degli errori di 3 ore dopo ogni simulazione; un ripasso mirato dopo ogni analisi; nell’ultima settimana nessun argomento nuovo. Mostrami il conto delle ore, che deve tornare con il totale. Non aggiungere argomenti né dati sull’esame che non ti ho dato.
+Mancano 6 settimane all’esame e posso studiare 10 ore a settimana. Preparami un piano con questo ciclo: ripasso per dominio in proporzione ai pesi Persone 33%, Processi 41%, Ambiente di business 26%; tre simulazioni complete da 260 minuti, cioè 240 minuti di esame più due pause da 10 minuti; un’analisi degli errori di 3 ore dopo ogni simulazione; un ripasso mirato dopo ogni analisi; nell’ultima settimana nessun argomento nuovo. Mostrami il conto delle ore, che deve tornare con il totale. Non aggiungere argomenti né dati sull’esame che non ti ho dato.
 
 Che cosa controllare. Con questi dati il conto deve dare 60 ore: 13 ore di simulazioni, 9 di analisi e 38 di ripasso, cioè, arrotondando alla mezz’ora come nel libro, 12,5 per Persone, 15,5 per Processi e 10 per Ambiente di business (paragrafo 22.5 e Tabella 22.13). Con altre ore, rifai tu le proporzioni. Rinvio. Paragrafi 22.5-22.7; Tabelle 22.13 e 22.14; Strumento 22.1.
 
